@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Datasets & heavy files
+*.csv
+*.xlsx
+*.xls
+*.parquet
+data/prepare/
+data/brut/
+
+# Trained models & binary exports
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+
+# MLflow local storage & tracking DB
+mlruns/
+mlartifacts/
+mlflow.db
+.mlflow/
+
+# DVC local cache
+.dvc/cache/
+.dvc/tmp/
+
+# Secrets & certificates
+.env
+.env.*
+!.env.example
+certs/
+*.pem
+*.key
+
+# Node / Expo / React Native
+node_modules/
+.expo/
+.expo-shared/
+
+# Flutter / Dart / Android / Windows generated
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.gradle/
+local.properties
+ephemeral/
+*.iml
+
+# Logs, editor & OS files
+*.log
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo

@@ -1,0 +1,28 @@
+preparation:
+  test_size: 0.25
+  random_state: 42
+
+entrainement:
+  algorithme: hist_gradient_boosting
+
+  hist_gradient_boosting:
+    max_iter: 150
+    learning_rate: 0.1
+    random_state: 42
+
+  gradient_boosting:
+    n_estimators: 150
+    max_depth: 4
+    learning_rate: 0.1
+    random_state: 42
+
+  arbre_decision:
+    max_depth: 6
+    random_state: 42
+
+  reg_logistique:
+    max_iter: 1000
+    random_state: 42
+
+validation:
+  seuil_f1: 0.75
